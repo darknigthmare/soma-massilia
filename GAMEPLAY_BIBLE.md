@@ -128,3 +128,11 @@ Les dialogues sont des ébauches structurées, pas des scènes finales. Les cata
 - [Technologies et styles futuristes](FUTURE_STYLE_TECH_SPEC.md) : douze véhicules SF, seize armes/outils, douze styles et six ensembles militaires.
 
 Les catalogues se recoupent potentiellement avec les lots précédents; dédupliquer avant attribution des identifiants définitifs. Toutes les extensions sont prospectives.
+
+## Lot 05 — opérations et simulation
+
+- [Opérations corporatistes](CORPORATE_OPERATIONS_BIBLE.md) : 24 synopsis, trois séquences détaillées, escouades et guerre économique.
+- [Simulation urbaine](URBAN_SIMULATION_SPEC.md) : 30 types d'intérieurs, six logements, trafic, 24 infrastructures, météo et activités.
+- [Progression et builds](PROGRESSION_BUILDS_SPEC.md) : 30 compétences à trois rangs, douze spécialisations de référence.
+
+Les valeurs sont prospectives; mapper aux systèmes historiques avant migration. Les synopsis peuvent recouper les contrats précédents et doivent être dédupliqués. Aucun changement de code.
