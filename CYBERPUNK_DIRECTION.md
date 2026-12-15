@@ -70,3 +70,18 @@ Marseille conserve relief, calcaire, Vieux-Port, corniches, escaliers, forts, î
 8. Mort définitive contre transfert : conséquences des cinq fins canoniques.
 
 Les dilemmes se matérialisent par choix de mission, services, dialogues et coûts. Aucun implant ne provoque automatiquement une perte d'humanité. La tension somatique représente adaptation et surcharge, pas un jugement moral.
+
+## Extension : Deus Ex, incarnation et cybermancie
+
+Deus Ex inspire les alternatives systémiques, les augmentations spécialisées et les conflits de gouvernance, sans reprise de contenu. Six états corporels proposés: biologique, médicalement augmenté, modulaire, hybride, synthétique intégral, présence distribuée temporaire. Aucun rang moral ni obligation de progression. Tension, énergie, maintenance, intimité et licence sont des contraintes distinctes. La présence distribuée ne contourne pas les fins terminales.
+
+| Famille | Quatre concepts d'augmentation |
+|---|---|
+| Cybercerveau | cache sensoriel, cloison mémorielle, interface Cortex, filtre affectif volontaire |
+| Optiques | multispectral, télémétrie, lecture de signatures, projection AR |
+| Membres | bras industriel, main de précision, jambes de franchissement, articulation amphibie |
+| Peau | derme adaptatif, isolation thermique, composite, peau personnalisable |
+| Réseau | relais personnel, antenne fictive, coprocesseur Spectre, pare-feu somatique |
+| Organes | cœur auxiliaire, filtre pulmonaire, réserve d'oxygène, stabilisateur métabolique |
+
+Ces 24 concepts peuvent recouper les implants antérieurs: dédupliquer avant création des IDs. Cybermancie jouable: accord de relais, écoute de mémoire, synchronisation volontaire, sanctuaire hors réseau, restauration d'archive, séparation de consciences. Trois lectures concurrentes: phénomène émergent, artefact corporatiste, croyance sincère. VÉNUS distingue conseil, prédiction et demande; journal consultable, suggestions non essentielles désactivables. Les effets restent fictifs et soumis aux règles du réseau.
