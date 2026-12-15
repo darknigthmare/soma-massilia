@@ -133,3 +133,7 @@ Réputation KŌSA ouvre services et cosmétiques, sans verrouiller la campagne. 
 ## Production et validation
 
 Tranche verticale: une rue Hikari, une salle arcade, trois mini-jeux réellement jouables, une boutique, trois PNJ, deux tenues Gothic Lolita, deux tenues traditionnelles futuristes, un contrat et un événement. Puis étendre aux 16 lieux, 22 styles et 12 jeux. Assets: façades, enseignes originales, bornes, écrans, mobilier, vêtements modulaires, coiffures, accessoires, portraits, animations et audio original. Vérifier lisibilité, respect culturel, compatibilité des gabarits, sauvegarde des scores, sortie de mini-jeu, absence de duplication de récompense et compatibilité avec les fins. Tout est prospectif, pas implémenté.
+
+## Extension arcade — direction conceptuelle révisée
+
+Voir [la bible des bornes japonaises](HIKARI_ARCADE_CONCEPT_BIBLE.md) : 14 bornes musicales, 12 autres bornes, contrôleurs physiques, tapis lumineux, écran circulaire, instruments, gestes aériens et tir sur rails. Cette direction prime sur la première liste pour les futures décisions de production; les anciens concepts sont à rapprocher sans doublons. Les prototypes HTML/SVG antérieurs restent expérimentaux. Le lot actuel est exclusivement conceptuel, conformément au brief corrigé.
