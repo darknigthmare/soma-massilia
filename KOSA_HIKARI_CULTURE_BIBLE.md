@@ -137,3 +137,7 @@ Tranche verticale: une rue Hikari, une salle arcade, trois mini-jeux réellement
 ## Extension arcade — direction conceptuelle révisée
 
 Voir [la bible des bornes japonaises](HIKARI_ARCADE_CONCEPT_BIBLE.md) : 14 bornes musicales, 12 autres bornes, contrôleurs physiques, tapis lumineux, écran circulaire, instruments, gestes aériens et tir sur rails. Cette direction prime sur la première liste pour les futures décisions de production; les anciens concepts sont à rapprocher sans doublons. Les prototypes HTML/SVG antérieurs restent expérimentaux. Le lot actuel est exclusivement conceptuel, conformément au brief corrigé.
+
+## Lot 10 — loisirs et cafés thématiques
+
+[Extension loisirs et cafés](HIKARI_LEISURE_CAFE_BIBLE.md) : 12 concepts de capture/collection, 8 card arcade games, 12 autres loisirs, 16 cafés/restaurants thématiques, dix quêtes et organisation des axes commerciaux. UFO catchers, gashapon gratuits, cartes physiques fictives, purikura, karaoke, maid cafés et butler cafés. Les commerces peuvent partager des bâtiments existants; dédupliquer les concepts antérieurs. Aucun code ni asset produit.
