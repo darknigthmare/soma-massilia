@@ -136,3 +136,10 @@ Les catalogues se recoupent potentiellement avec les lots précédents; dédupli
 - [Progression et builds](PROGRESSION_BUILDS_SPEC.md) : 30 compétences à trois rangs, douze spécialisations de référence.
 
 Les valeurs sont prospectives; mapper aux systèmes historiques avant migration. Les synopsis peuvent recouper les contrats précédents et doivent être dédupliqués. Aucun changement de code.
+
+## Lot 06 — couverture transversale et audit
+
+- [Systèmes transversaux](CROSS_SYSTEMS_SPEC.md) : santé, furtivité, exploration, logistique, recherche, médias, justice, accessibilité et rejouabilité.
+- [Audit de couverture](COVERAGE_PRODUCTION_AUDIT.md) : matrice de 30 domaines, lacunes, localisation, audio, déduplication et neuf portes de production.
+
+Audit documentaire uniquement; aucun test de code ni de navigateur exécuté. Les lacunes restantes sont explicites dans la matrice.
