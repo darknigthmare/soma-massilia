@@ -143,3 +143,11 @@ Les valeurs sont prospectives; mapper aux systèmes historiques avant migration.
 - [Audit de couverture](COVERAGE_PRODUCTION_AUDIT.md) : matrice de 30 domaines, lacunes, localisation, audio, déduplication et neuf portes de production.
 
 Audit documentaire uniquement; aucun test de code ni de navigateur exécuté. Les lacunes restantes sont explicites dans la matrice.
+
+## Lot 07 — approfondissement des lacunes
+
+- [Level design des mégastructures](MEGASTRUCTURE_LEVEL_DESIGN.md) : 16 bâtiments, 110 secteurs fonctionnels et liaisons.
+- [Données de production](PRODUCTION_DATA_SPEC.md) : statistiques initiales des 20 profils de bestiaire existants, 24 recettes et 32 cues audio.
+- [Missions scénarisées](MISSION_SCENARIOS_SPEC.md) : six opérations existantes détaillées, dialogues de travail, alternatives, conséquences et tests.
+
+Les entrées existantes sont approfondies, pas comptées comme nouveaux modèles. Plans non géométriques, valeurs non testées, scripts non exécutables.
