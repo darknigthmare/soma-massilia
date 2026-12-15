@@ -111,3 +111,12 @@ P0: catalogues, états IA, sauvegarde et tests de non-régression. P1: arsenal e
 - [Spécifications systémiques](SYSTEMS_SPEC.md) : IA, combat, Cortex, corps, implants, progression, économie et boss.
 
 Les annexes sont des cibles de conception à valider et non des fonctionnalités livrées.
+
+## 18. Annexes de production — lot 03
+
+- [Personnages et relations](CHARACTERS_BIBLE.md) : 20 personnages originaux, six compagnons candidats.
+- [Équipements et fabricants](EQUIPMENT_BIBLE.md) : dix fabricants, 40 pièces vestimentaires, inventaire et atelier.
+- [Bestiaire](BESTIARY_BIBLE.md) : 20 profils de machines, faune et cyberorganiques.
+- [Interfaces et assets](UI_ASSET_BIBLE.md) : 22 écrans, matrice de production et contrôles visuels.
+
+Les dialogues sont des ébauches structurées, pas des scènes finales. Les catalogues sont prospectifs et nécessitent audit des assets existants, équilibrage et validation avant implémentation.
