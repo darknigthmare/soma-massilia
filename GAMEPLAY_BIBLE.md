@@ -103,3 +103,11 @@ Catalogues data-driven avec identifiants stables, références de sprites, stati
 ## 16. Feuille de route
 
 P0: catalogues, états IA, sauvegarde et tests de non-régression. P1: arsenal et combat, animations, PNJ routines, perception, Cortex. P2: scooter/skiff, garage, routes et collisions. P3: Spectre enrichi, économie, alertes et conséquences territoriales. P4: verticalité, extensions régionales, compagnons, activités et contrats. P5: équilibrage, accessibilité, performance, validation complète. Chaque lot exige une tranche jouable, assets intégrés, tests et mise à jour README/AUDIT/VALIDATION. Les volumes et paramètres sont des propositions, non des engagements de livraison.
+
+## 17. Annexes de production — lot 02
+
+- [Catalogues détaillés](DESIGN_CATALOGS.md) : 24 équipements, 18 véhicules, 36 rôles PNJ.
+- [Atlas et missions](WORLD_MISSIONS_BIBLE.md) : 13 secteurs, 78 sous-zones, 13 contrats signatures, 20 missions secondaires.
+- [Spécifications systémiques](SYSTEMS_SPEC.md) : IA, combat, Cortex, corps, implants, progression, économie et boss.
+
+Les annexes sont des cibles de conception à valider et non des fonctionnalités livrées.
