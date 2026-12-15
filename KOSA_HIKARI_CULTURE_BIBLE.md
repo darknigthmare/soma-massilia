@@ -141,3 +141,7 @@ Voir [la bible des bornes japonaises](HIKARI_ARCADE_CONCEPT_BIBLE.md) : 14 borne
 ## Lot 10 — loisirs et cafés thématiques
 
 [Extension loisirs et cafés](HIKARI_LEISURE_CAFE_BIBLE.md) : 12 concepts de capture/collection, 8 card arcade games, 12 autres loisirs, 16 cafés/restaurants thématiques, dix quêtes et organisation des axes commerciaux. UFO catchers, gashapon gratuits, cartes physiques fictives, purikura, karaoke, maid cafés et butler cafés. Les commerces peuvent partager des bâtiments existants; dédupliquer les concepts antérieurs. Aucun code ni asset produit.
+
+## Lot 11 — identité marseillaise et française partagée
+
+[Hikari–Massilia](HIKARI_MASSILIA_CULTURE_BIBLE.md) : 24 concepts de bornes locales, 12 cafés et lieux, 12 styles vestimentaires (48 concepts de tenues), six collections et dix quêtes/événements. Les inspirations françaises, provençales et japonaises cohabitent dans les mêmes salles, commerces et rues; aucune enclave séparée. Les concepts recoupant les catalogues précédents sont à fusionner avant production. Lot exclusivement conceptuel.
