@@ -151,3 +151,7 @@ Audit documentaire uniquement; aucun test de code ni de navigateur exécuté. Le
 - [Missions scénarisées](MISSION_SCENARIOS_SPEC.md) : six opérations existantes détaillées, dialogues de travail, alternatives, conséquences et tests.
 
 Les entrées existantes sont approfondies, pas comptées comme nouveaux modèles. Plans non géométriques, valeurs non testées, scripts non exécutables.
+
+## Lot 08 — culture japonaise, modes alternatives et arcades
+
+[ KŌSA et Passage Hikari](KOSA_HIKARI_CULTURE_BIBLE.md) : faction culturelle candidate, quartier Akihabara méditerranéen, 16 lieux, 22 styles vestimentaires, 88 concepts de tenues, cosplay, 12 mini-jeux arcade, huit personnages adultes, douze quêtes et événements. Les sept factions historiques restent intactes jusqu'à validation de la nouvelle faction; les catalogues sont à dédupliquer. Les mini-jeux sont des objectifs de développement, non des fonctionnalités déjà jouables.
