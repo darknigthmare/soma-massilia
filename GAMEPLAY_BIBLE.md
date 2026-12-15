@@ -120,3 +120,11 @@ Les annexes sont des cibles de conception à valider et non des fonctionnalités
 - [Interfaces et assets](UI_ASSET_BIBLE.md) : 22 écrans, matrice de production et contrôles visuels.
 
 Les dialogues sont des ébauches structurées, pas des scènes finales. Les catalogues sont prospectifs et nécessitent audit des assets existants, équilibrage et validation avant implémentation.
+
+## Extension cyberpunk approfondie
+
+- [Direction cyberpunk et transhumanisme](CYBERPUNK_DIRECTION.md) : corporations, mégastructures, dilemmes, augmentations.
+- [Cyberspace profond](CYBERSPACE_DEEP_SPEC.md) : douze environnements, vingt programmes fictifs, huit contre-IA et six disciplines cybermanciennes.
+- [Technologies et styles futuristes](FUTURE_STYLE_TECH_SPEC.md) : douze véhicules SF, seize armes/outils, douze styles et six ensembles militaires.
+
+Les catalogues se recoupent potentiellement avec les lots précédents; dédupliquer avant attribution des identifiants définitifs. Toutes les extensions sont prospectives.
