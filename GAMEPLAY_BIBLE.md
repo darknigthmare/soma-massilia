@@ -155,3 +155,7 @@ Les entrées existantes sont approfondies, pas comptées comme nouveaux modèles
 ## Lot 08 — culture japonaise, modes alternatives et arcades
 
 [ KŌSA et Passage Hikari](KOSA_HIKARI_CULTURE_BIBLE.md) : faction culturelle candidate, quartier Akihabara méditerranéen, 16 lieux, 22 styles vestimentaires, 88 concepts de tenues, cosplay, 12 mini-jeux arcade, huit personnages adultes, douze quêtes et événements. Les sept factions historiques restent intactes jusqu'à validation de la nouvelle faction; les catalogues sont à dédupliquer. Les mini-jeux sont des objectifs de développement, non des fonctionnalités déjà jouables.
+
+## Lot 12 — fondation géographique et cohérence globale
+
+[Spécification OSM et cohérence](WORLD_OSM_COHERENCE_SPEC.md) : décision utilisateur de fonder la ville sur les données géographiques réelles, couches de transformation 2197, streaming, contrats inter-systèmes, hiérarchie documentaire et priorités. Cette décision complète les cartes compactes historiques sans prétendre les avoir remplacées. Audit documentaire uniquement; licences et faisabilité technique à vérifier avant distribution.
