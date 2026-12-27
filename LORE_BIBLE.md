@@ -92,3 +92,7 @@ Huit familles d’implants et cinq branches de compétences modifient réellemen
 ## Présentation publique
 
 Tous les personnages sont adultes. Dette corporelle, consentement, apparence marchandisée, exploitation, mémoire et mortalité sont traités sans présentation sexuelle explicite. Le contenu public ne comporte pas les scènes graphiques facultatives envisagées dans le postulat. Une copie peut diverger; aucune sauvegarde ne prouve une résurrection certaine de la personne précédente.
+
+## Extension de conception gameplay
+
+Voir [la bible gameplay et systèmes](GAMEPLAY_BIBLE.md) pour les catalogues, comportements IA, véhicules, armes, progression et feuille de route. Ces propositions ne modifient pas le canon ni le périmètre implémenté de la version 0.6.0.

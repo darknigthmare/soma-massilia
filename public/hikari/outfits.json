@@ -1,0 +1,222 @@
+[
+  {
+    "id": "gothic-lolita",
+    "name": "Gothic Lolita",
+    "palette": [
+      "#171723",
+      "#a49bbd"
+    ],
+    "shape": "dress",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 160\" role=\"img\"><title>Gothic Lolita</title><path d=\"M37 30L23 38 12 78 24 83 36 58 34 83 66 83 64 58 76 83 88 78 77 38 63 30 50 42Z\" fill=\"#171723\" stroke=\"#a49bbd\" stroke-width=\"2\"/><path d=\"M34 79Q20 105 13 145Q50 157 87 145Q80 105 66 79Z\" fill=\"#171723\" stroke=\"#a49bbd\" stroke-width=\"2\"/><path d=\"M16 137Q50 149 84 137M21 123Q50 135 79 123M34 83L28 137M50 83V143M66 83L72 137\" fill=\"none\" stroke=\"#a49bbd\" stroke-width=\"2\"/><path d=\"M43 43L57 43 50 54Z\" fill=\"#a49bbd\"/><path d=\"M38 60H45M55 60H62\" stroke=\"#a49bbd\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"68\" r=\"3\" fill=\"#a49bbd\"/></svg>"
+  },
+  {
+    "id": "classic-lolita",
+    "name": "Classic Lolita",
+    "palette": [
+      "#754e4c",
+      "#e7cda9"
+    ],
+    "shape": "dress",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 160\" role=\"img\"><title>Classic Lolita</title><path d=\"M37 30L23 38 12 78 24 83 36 58 34 83 66 83 64 58 76 83 88 78 77 38 63 30 50 42Z\" fill=\"#754e4c\" stroke=\"#e7cda9\" stroke-width=\"2\"/><path d=\"M34 79Q20 105 13 145Q50 157 87 145Q80 105 66 79Z\" fill=\"#754e4c\" stroke=\"#e7cda9\" stroke-width=\"2\"/><path d=\"M16 137Q50 149 84 137M21 123Q50 135 79 123M34 83L28 137M50 83V143M66 83L72 137\" fill=\"none\" stroke=\"#e7cda9\" stroke-width=\"2\"/><path d=\"M43 43L57 43 50 54Z\" fill=\"#e7cda9\"/><path d=\"M38 60H45M55 60H62\" stroke=\"#e7cda9\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"68\" r=\"3\" fill=\"#e7cda9\"/></svg>"
+  },
+  {
+    "id": "sweet-lolita",
+    "name": "Sweet Lolita",
+    "palette": [
+      "#e9a9c8",
+      "#fff1d6"
+    ],
+    "shape": "dress",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 160\" role=\"img\"><title>Sweet Lolita</title><path d=\"M37 30L23 38 12 78 24 83 36 58 34 83 66 83 64 58 76 83 88 78 77 38 63 30 50 42Z\" fill=\"#e9a9c8\" stroke=\"#fff1d6\" stroke-width=\"2\"/><path d=\"M34 79Q20 105 13 145Q50 157 87 145Q80 105 66 79Z\" fill=\"#e9a9c8\" stroke=\"#fff1d6\" stroke-width=\"2\"/><path d=\"M16 137Q50 149 84 137M21 123Q50 135 79 123M34 83L28 137M50 83V143M66 83L72 137\" fill=\"none\" stroke=\"#fff1d6\" stroke-width=\"2\"/><path d=\"M43 43L57 43 50 54Z\" fill=\"#fff1d6\"/><path d=\"M38 60H45M55 60H62\" stroke=\"#fff1d6\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"68\" r=\"3\" fill=\"#fff1d6\"/></svg>"
+  },
+  {
+    "id": "punk-lolita",
+    "name": "Punk Lolita",
+    "palette": [
+      "#272536",
+      "#d84c65"
+    ],
+    "shape": "dress",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 160\" role=\"img\"><title>Punk Lolita</title><path d=\"M37 30L23 38 12 78 24 83 36 58 34 83 66 83 64 58 76 83 88 78 77 38 63 30 50 42Z\" fill=\"#272536\" stroke=\"#d84c65\" stroke-width=\"2\"/><path d=\"M34 79Q20 105 13 145Q50 157 87 145Q80 105 66 79Z\" fill=\"#272536\" stroke=\"#d84c65\" stroke-width=\"2\"/><path d=\"M16 137Q50 149 84 137M21 123Q50 135 79 123M34 83L28 137M50 83V143M66 83L72 137\" fill=\"none\" stroke=\"#d84c65\" stroke-width=\"2\"/><path d=\"M43 43L57 43 50 54Z\" fill=\"#d84c65\"/><path d=\"M38 60H45M55 60H62\" stroke=\"#d84c65\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"68\" r=\"3\" fill=\"#d84c65\"/></svg>"
+  },
+  {
+    "id": "ouji",
+    "name": "Ouji",
+    "palette": [
+      "#242f4a",
+      "#d5bc83"
+    ],
+    "shape": "suit",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 160\" role=\"img\"><title>Ouji</title><path d=\"M37 30L23 38 12 78 24 83 36 58 34 83 66 83 64 58 76 83 88 78 77 38 63 30 50 42Z\" fill=\"#242f4a\" stroke=\"#d5bc83\" stroke-width=\"2\"/><path d=\"M34 80L29 145H46L50 100 54 145H71L66 80Z\" fill=\"#242f4a\" stroke=\"#d5bc83\" stroke-width=\"2\"/><path d=\"M38 60H45M55 60H62\" stroke=\"#d5bc83\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"68\" r=\"3\" fill=\"#d5bc83\"/></svg>"
+  },
+  {
+    "id": "visual-kei",
+    "name": "Visual Kei",
+    "palette": [
+      "#231d31",
+      "#b276dc"
+    ],
+    "shape": "coat",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 160\" role=\"img\"><title>Visual Kei</title><path d=\"M37 30L23 38 12 78 24 83 36 58 34 83 66 83 64 58 76 83 88 78 77 38 63 30 50 42Z\" fill=\"#231d31\" stroke=\"#b276dc\" stroke-width=\"2\"/><path d=\"M34 80L29 145H46L50 100 54 145H71L66 80Z\" fill=\"#231d31\" stroke=\"#b276dc\" stroke-width=\"2\"/><path d=\"M34 65L21 130 45 122 50 83 55 122 79 130 66 65\" fill=\"#231d31\" stroke=\"#b276dc\" stroke-width=\"2\"/><path d=\"M38 60H45M55 60H62\" stroke=\"#b276dc\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"68\" r=\"3\" fill=\"#b276dc\"/></svg>"
+  },
+  {
+    "id": "jirai-kei",
+    "name": "Jirai Kei",
+    "palette": [
+      "#24202d",
+      "#e9a1bd"
+    ],
+    "shape": "dress",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 160\" role=\"img\"><title>Jirai Kei</title><path d=\"M37 30L23 38 12 78 24 83 36 58 34 83 66 83 64 58 76 83 88 78 77 38 63 30 50 42Z\" fill=\"#24202d\" stroke=\"#e9a1bd\" stroke-width=\"2\"/><path d=\"M34 79Q20 105 13 145Q50 157 87 145Q80 105 66 79Z\" fill=\"#24202d\" stroke=\"#e9a1bd\" stroke-width=\"2\"/><path d=\"M16 137Q50 149 84 137M21 123Q50 135 79 123M34 83L28 137M50 83V143M66 83L72 137\" fill=\"none\" stroke=\"#e9a1bd\" stroke-width=\"2\"/><path d=\"M43 43L57 43 50 54Z\" fill=\"#e9a1bd\"/><path d=\"M38 60H45M55 60H62\" stroke=\"#e9a1bd\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"68\" r=\"3\" fill=\"#e9a1bd\"/></svg>"
+  },
+  {
+    "id": "decora",
+    "name": "Decora",
+    "palette": [
+      "#f3a75b",
+      "#67d8cf"
+    ],
+    "shape": "street",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 160\" role=\"img\"><title>Decora</title><path d=\"M37 30L23 38 12 78 24 83 36 58 34 83 66 83 64 58 76 83 88 78 77 38 63 30 50 42Z\" fill=\"#f3a75b\" stroke=\"#67d8cf\" stroke-width=\"2\"/><path d=\"M34 80L29 145H46L50 100 54 145H71L66 80Z\" fill=\"#f3a75b\" stroke=\"#67d8cf\" stroke-width=\"2\"/><path d=\"M38 60H45M55 60H62\" stroke=\"#67d8cf\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"68\" r=\"3\" fill=\"#67d8cf\"/></svg>"
+  },
+  {
+    "id": "fairy-kei",
+    "name": "Fairy Kei",
+    "palette": [
+      "#c3a9ed",
+      "#b9e8e3"
+    ],
+    "shape": "street",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 160\" role=\"img\"><title>Fairy Kei</title><path d=\"M37 30L23 38 12 78 24 83 36 58 34 83 66 83 64 58 76 83 88 78 77 38 63 30 50 42Z\" fill=\"#c3a9ed\" stroke=\"#b9e8e3\" stroke-width=\"2\"/><path d=\"M34 80L29 145H46L50 100 54 145H71L66 80Z\" fill=\"#c3a9ed\" stroke=\"#b9e8e3\" stroke-width=\"2\"/><path d=\"M38 60H45M55 60H62\" stroke=\"#b9e8e3\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"68\" r=\"3\" fill=\"#b9e8e3\"/></svg>"
+  },
+  {
+    "id": "gyaru",
+    "name": "Gyaru",
+    "palette": [
+      "#a96c48",
+      "#f5d6a5"
+    ],
+    "shape": "street",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 160\" role=\"img\"><title>Gyaru</title><path d=\"M37 30L23 38 12 78 24 83 36 58 34 83 66 83 64 58 76 83 88 78 77 38 63 30 50 42Z\" fill=\"#a96c48\" stroke=\"#f5d6a5\" stroke-width=\"2\"/><path d=\"M34 80L29 145H46L50 100 54 145H71L66 80Z\" fill=\"#a96c48\" stroke=\"#f5d6a5\" stroke-width=\"2\"/><path d=\"M38 60H45M55 60H62\" stroke=\"#f5d6a5\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"68\" r=\"3\" fill=\"#f5d6a5\"/></svg>"
+  },
+  {
+    "id": "mori-kei",
+    "name": "Mori Kei",
+    "palette": [
+      "#6e8060",
+      "#d9c9a9"
+    ],
+    "shape": "coat",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 160\" role=\"img\"><title>Mori Kei</title><path d=\"M37 30L23 38 12 78 24 83 36 58 34 83 66 83 64 58 76 83 88 78 77 38 63 30 50 42Z\" fill=\"#6e8060\" stroke=\"#d9c9a9\" stroke-width=\"2\"/><path d=\"M34 80L29 145H46L50 100 54 145H71L66 80Z\" fill=\"#6e8060\" stroke=\"#d9c9a9\" stroke-width=\"2\"/><path d=\"M34 65L21 130 45 122 50 83 55 122 79 130 66 65\" fill=\"#6e8060\" stroke=\"#d9c9a9\" stroke-width=\"2\"/><path d=\"M38 60H45M55 60H62\" stroke=\"#d9c9a9\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"68\" r=\"3\" fill=\"#d9c9a9\"/></svg>"
+  },
+  {
+    "id": "harajuku-mix",
+    "name": "Harajuku Mix",
+    "palette": [
+      "#e75d87",
+      "#f2d26b"
+    ],
+    "shape": "street",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 160\" role=\"img\"><title>Harajuku Mix</title><path d=\"M37 30L23 38 12 78 24 83 36 58 34 83 66 83 64 58 76 83 88 78 77 38 63 30 50 42Z\" fill=\"#e75d87\" stroke=\"#f2d26b\" stroke-width=\"2\"/><path d=\"M34 80L29 145H46L50 100 54 145H71L66 80Z\" fill=\"#e75d87\" stroke=\"#f2d26b\" stroke-width=\"2\"/><path d=\"M38 60H45M55 60H62\" stroke=\"#f2d26b\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"68\" r=\"3\" fill=\"#f2d26b\"/></svg>"
+  },
+  {
+    "id": "ura-harajuku",
+    "name": "Ura-Harajuku",
+    "palette": [
+      "#3e5265",
+      "#e2a76b"
+    ],
+    "shape": "street",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 160\" role=\"img\"><title>Ura-Harajuku</title><path d=\"M37 30L23 38 12 78 24 83 36 58 34 83 66 83 64 58 76 83 88 78 77 38 63 30 50 42Z\" fill=\"#3e5265\" stroke=\"#e2a76b\" stroke-width=\"2\"/><path d=\"M34 80L29 145H46L50 100 54 145H71L66 80Z\" fill=\"#3e5265\" stroke=\"#e2a76b\" stroke-width=\"2\"/><path d=\"M38 60H45M55 60H62\" stroke=\"#e2a76b\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"68\" r=\"3\" fill=\"#e2a76b\"/></svg>"
+  },
+  {
+    "id": "tokyo-techwear",
+    "name": "Tokyo Techwear",
+    "palette": [
+      "#202b35",
+      "#62c5cc"
+    ],
+    "shape": "coat",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 160\" role=\"img\"><title>Tokyo Techwear</title><path d=\"M37 30L23 38 12 78 24 83 36 58 34 83 66 83 64 58 76 83 88 78 77 38 63 30 50 42Z\" fill=\"#202b35\" stroke=\"#62c5cc\" stroke-width=\"2\"/><path d=\"M34 80L29 145H46L50 100 54 145H71L66 80Z\" fill=\"#202b35\" stroke=\"#62c5cc\" stroke-width=\"2\"/><path d=\"M34 65L21 130 45 122 50 83 55 122 79 130 66 65\" fill=\"#202b35\" stroke=\"#62c5cc\" stroke-width=\"2\"/><path d=\"M38 60H45M55 60H62\" stroke=\"#62c5cc\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"68\" r=\"3\" fill=\"#62c5cc\"/></svg>"
+  },
+  {
+    "id": "minimaliste",
+    "name": "Minimaliste",
+    "palette": [
+      "#c6c4bd",
+      "#353942"
+    ],
+    "shape": "suit",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 160\" role=\"img\"><title>Minimaliste</title><path d=\"M37 30L23 38 12 78 24 83 36 58 34 83 66 83 64 58 76 83 88 78 77 38 63 30 50 42Z\" fill=\"#c6c4bd\" stroke=\"#353942\" stroke-width=\"2\"/><path d=\"M34 80L29 145H46L50 100 54 145H71L66 80Z\" fill=\"#c6c4bd\" stroke=\"#353942\" stroke-width=\"2\"/><path d=\"M38 60H45M55 60H62\" stroke=\"#353942\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"68\" r=\"3\" fill=\"#353942\"/></svg>"
+  },
+  {
+    "id": "cyber-goth",
+    "name": "Cyber-goth",
+    "palette": [
+      "#171b27",
+      "#80d5a5"
+    ],
+    "shape": "coat",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 160\" role=\"img\"><title>Cyber-goth</title><path d=\"M37 30L23 38 12 78 24 83 36 58 34 83 66 83 64 58 76 83 88 78 77 38 63 30 50 42Z\" fill=\"#171b27\" stroke=\"#80d5a5\" stroke-width=\"2\"/><path d=\"M34 80L29 145H46L50 100 54 145H71L66 80Z\" fill=\"#171b27\" stroke=\"#80d5a5\" stroke-width=\"2\"/><path d=\"M34 65L21 130 45 122 50 83 55 122 79 130 66 65\" fill=\"#171b27\" stroke=\"#80d5a5\" stroke-width=\"2\"/><path d=\"M38 60H45M55 60H62\" stroke=\"#80d5a5\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"68\" r=\"3\" fill=\"#80d5a5\"/></svg>"
+  },
+  {
+    "id": "kimono",
+    "name": "Kimono futuriste",
+    "palette": [
+      "#344a79",
+      "#d9ad64"
+    ],
+    "shape": "kimono",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 160\" role=\"img\"><title>Kimono futuriste</title><path d=\"M37 30L23 38 12 78 24 83 36 58 34 83 66 83 64 58 76 83 88 78 77 38 63 30 50 42Z\" fill=\"#344a79\" stroke=\"#d9ad64\" stroke-width=\"2\"/><path d=\"M34 72L19 148H81L66 72Z\" fill=\"#344a79\" stroke=\"#d9ad64\" stroke-width=\"2\"/><path d=\"M37 30L64 78 40 148M63 30L36 78\" stroke=\"#d9ad64\" stroke-width=\"3\" fill=\"none\"/><rect x=\"30\" y=\"72\" width=\"40\" height=\"15\" rx=\"2\" fill=\"#d9ad64\"/><path d=\"M38 60H45M55 60H62\" stroke=\"#d9ad64\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"68\" r=\"3\" fill=\"#d9ad64\"/></svg>"
+  },
+  {
+    "id": "yukata",
+    "name": "Yukata futuriste",
+    "palette": [
+      "#91b7d1",
+      "#e4a5b8"
+    ],
+    "shape": "kimono",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 160\" role=\"img\"><title>Yukata futuriste</title><path d=\"M37 30L23 38 12 78 24 83 36 58 34 83 66 83 64 58 76 83 88 78 77 38 63 30 50 42Z\" fill=\"#91b7d1\" stroke=\"#e4a5b8\" stroke-width=\"2\"/><path d=\"M34 72L19 148H81L66 72Z\" fill=\"#91b7d1\" stroke=\"#e4a5b8\" stroke-width=\"2\"/><path d=\"M37 30L64 78 40 148M63 30L36 78\" stroke=\"#e4a5b8\" stroke-width=\"3\" fill=\"none\"/><rect x=\"30\" y=\"72\" width=\"40\" height=\"15\" rx=\"2\" fill=\"#e4a5b8\"/><path d=\"M38 60H45M55 60H62\" stroke=\"#e4a5b8\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"68\" r=\"3\" fill=\"#e4a5b8\"/></svg>"
+  },
+  {
+    "id": "hakama",
+    "name": "Hakama contemporain",
+    "palette": [
+      "#343d50",
+      "#b8b2a1"
+    ],
+    "shape": "hakama",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 160\" role=\"img\"><title>Hakama contemporain</title><path d=\"M37 30L23 38 12 78 24 83 36 58 34 83 66 83 64 58 76 83 88 78 77 38 63 30 50 42Z\" fill=\"#343d50\" stroke=\"#b8b2a1\" stroke-width=\"2\"/><path d=\"M34 80L16 145H47L50 95 53 145H84L66 80Z\" fill=\"#343d50\" stroke=\"#b8b2a1\" stroke-width=\"2\"/><path d=\"M35 85L27 141M65 85L73 141\" stroke=\"#b8b2a1\" fill=\"none\"/><path d=\"M38 60H45M55 60H62\" stroke=\"#b8b2a1\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"68\" r=\"3\" fill=\"#b8b2a1\"/></svg>"
+  },
+  {
+    "id": "haori",
+    "name": "Haori urbain",
+    "palette": [
+      "#527b78",
+      "#d5b87a"
+    ],
+    "shape": "coat",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 160\" role=\"img\"><title>Haori urbain</title><path d=\"M37 30L23 38 12 78 24 83 36 58 34 83 66 83 64 58 76 83 88 78 77 38 63 30 50 42Z\" fill=\"#527b78\" stroke=\"#d5b87a\" stroke-width=\"2\"/><path d=\"M34 80L29 145H46L50 100 54 145H71L66 80Z\" fill=\"#527b78\" stroke=\"#d5b87a\" stroke-width=\"2\"/><path d=\"M34 65L21 130 45 122 50 83 55 122 79 130 66 65\" fill=\"#527b78\" stroke=\"#d5b87a\" stroke-width=\"2\"/><path d=\"M38 60H45M55 60H62\" stroke=\"#d5b87a\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"68\" r=\"3\" fill=\"#d5b87a\"/></svg>"
+  },
+  {
+    "id": "jinbei",
+    "name": "Jinbei futuriste",
+    "palette": [
+      "#8b9baf",
+      "#e0d6b8"
+    ],
+    "shape": "suit",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 160\" role=\"img\"><title>Jinbei futuriste</title><path d=\"M37 30L23 38 12 78 24 83 36 58 34 83 66 83 64 58 76 83 88 78 77 38 63 30 50 42Z\" fill=\"#8b9baf\" stroke=\"#e0d6b8\" stroke-width=\"2\"/><path d=\"M34 80L29 145H46L50 100 54 145H71L66 80Z\" fill=\"#8b9baf\" stroke=\"#e0d6b8\" stroke-width=\"2\"/><path d=\"M38 60H45M55 60H62\" stroke=\"#e0d6b8\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"68\" r=\"3\" fill=\"#e0d6b8\"/></svg>"
+  },
+  {
+    "id": "noragi",
+    "name": "Noragi portuaire",
+    "palette": [
+      "#4a6374",
+      "#bd9369"
+    ],
+    "shape": "coat",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 160\" role=\"img\"><title>Noragi portuaire</title><path d=\"M37 30L23 38 12 78 24 83 36 58 34 83 66 83 64 58 76 83 88 78 77 38 63 30 50 42Z\" fill=\"#4a6374\" stroke=\"#bd9369\" stroke-width=\"2\"/><path d=\"M34 80L29 145H46L50 100 54 145H71L66 80Z\" fill=\"#4a6374\" stroke=\"#bd9369\" stroke-width=\"2\"/><path d=\"M34 65L21 130 45 122 50 83 55 122 79 130 66 65\" fill=\"#4a6374\" stroke=\"#bd9369\" stroke-width=\"2\"/><path d=\"M38 60H45M55 60H62\" stroke=\"#bd9369\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"68\" r=\"3\" fill=\"#bd9369\"/></svg>"
+  }
+]

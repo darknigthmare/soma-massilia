@@ -68,6 +68,6 @@ Testez le hors ligne sur **le build de production**, pas sur le serveur de déve
 
 ## Documents permanents
 
-[Postulat accessible](POSTULAT_SOURCE.md) · [Lore et interprétations](LORE_BIBLE.md) · [Reconstruction](RECONSTRUCTION.md) · [Provenance des assets](ASSET_PROVENANCE.md) · [Audit](AUDIT.md) · [Contrôles exécutés](VALIDATION.md) · [Livraison](RELEASE.md) · [Journal des versions](CHANGELOG.md).
+[Postulat accessible](POSTULAT_SOURCE.md) · [Lore et interprétations](LORE_BIBLE.md) · [Bible gameplay et systèmes (conception)](GAMEPLAY_BIBLE.md) · [Reconstruction](RECONSTRUCTION.md) · [Provenance des assets](ASSET_PROVENANCE.md) · [Audit](AUDIT.md) · [Contrôles exécutés](VALIDATION.md) · [Livraison](RELEASE.md) · [Journal des versions](CHANGELOG.md).
 
 La transcription source disponible est limitée à 20 000 caractères et explicitement tronquée. L’archive binaire annoncée n’a jamais été récupérée. Ce dépôt ne prétend pas en restaurer les fichiers exacts.
